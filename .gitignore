@@ -1,0 +1,29 @@
+#ambientes
+venv/
+env/
+.env/
+
+#variaveis de ambiente
+.env
+
+#Dados
+data/nao_processada/*
+data/processada/*
+*.csv
+*.json
+
+#cache
+_pycache__/
+*.pyc
+*.pyo
+
+#IDE
+.vscode/
+*.swp
+
+#Logs
+*.log
+
+# Sistema 
+.DS_Storee
+Thumbs.db
